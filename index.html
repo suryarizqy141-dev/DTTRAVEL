@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Utama - UTS Web I</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+
+        p {
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+
+        #pesan {
+            font-size: 1.2em;
+            color: #27ae60;
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #eafaf1;
+            border-left: 4px solid #27ae60;
+            border-radius: 4px;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 10px 24px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #2980b9;
+        }
+
+        a {
+            color: #3498db;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Bagian 1: Heading dan Paragraf -->
+    <h1>Selamat Datang di Halaman UTS Pemrograman Berbasis Web I</h1>
+
+    <p>
+        Nama: <strong>Muhammad Budi Santoso</strong> &nbsp;|&nbsp;
+        NIM: <em>2024510001</em>
+    </p>
+
+    <p>
+        Ini adalah halaman utama yang dibuat sebagai bagian dari Ujian Tengah Semester
+        mata kuliah Pemrograman Berbasis Web I, Program Studi Sistem Informasi,
+        Universitas Bina Bangsa.
+    </p>
+
+    <hr>
+
+    <!-- Bagian 4: JavaScript & DOM Manipulation -->
+    <h2>Bagian 4: JavaScript & DOM Manipulation</h2>
+
+    <p id="pesan">Selamat Datang</p>
+
+    <button onclick="ubahPesan()">Klik Saya</button>
+
+    <hr>
+
+    <p><a href="jadwal.html">→ Lihat Jadwal Kuliah</a> &nbsp;|&nbsp; <a href="data.html">→ Lihat Data Pengguna (Fetch API)</a></p>
+
+    <!-- Bagian 4: Script JavaScript -->
+    <script>
+        function ubahPesan() {
+            document.getElementById("pesan").textContent = "Anda Berhasil Mengikuti UTS!";
+        }
+    </script>
+
+</body>
+</html>
